@@ -2,14 +2,14 @@ import React from 'react';
 
 const RealMentorSkeleton: React.FC = () => {
   return (
-    <div className="min-h-screen w-full bg-[#fdfaf2] dark:bg-zinc-900 animate-pulse flex flex-col justify-between select-none transition-colors duration-200">
+    <div className="min-h-screen w-full animate-pulse select-none flex flex-col justify-between bg-[#f6f7fb] transition-colors duration-200 dark:bg-[#0b1020]">
       
       {/* 1. HEADER / NAVBAR */}
-      <header className="w-full h-16 px-6 md:px-12 flex items-center justify-between border-b border-stone-200/60 dark:border-zinc-800 bg-[#fdfaf2] dark:bg-[#0b0f19]">
+      <header className="w-full h-[72px] px-6 md:px-12 flex items-center justify-between border-b border-slate-200/60 bg-white/80 dark:border-white/10 dark:bg-slate-950/80">
         {/* Logo Area */}
         <div className="flex items-center gap-3">
           <div className="h-7 w-32 bg-stone-300 dark:bg-zinc-700 rounded-md" />
-          <div className="h-8 w-6 bg-amber-400/40 dark:bg-amber-500/30 rounded-sm" />
+          <div className="h-8 w-6 rounded-sm bg-violet-400/30 dark:bg-violet-500/30" />
         </div>
         
         {/* Right Nav Actions */}
@@ -37,7 +37,7 @@ const RealMentorSkeleton: React.FC = () => {
         {/* CTA Buttons Placeholders */}
         <div className="flex items-center gap-4 mb-12">
           {/* Primary Button */}
-          <div className="h-12 w-36 bg-amber-400/30 dark:bg-amber-500/20 rounded-lg" />
+          <div className="h-12 w-36 rounded-lg bg-violet-400/30 dark:bg-violet-500/20" />
           {/* Secondary Button */}
           <div className="h-12 w-36 bg-stone-300/40 dark:bg-zinc-800/50 border border-stone-300/60 dark:border-zinc-700/40 rounded-lg" />
         </div>

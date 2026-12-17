@@ -331,7 +331,7 @@ const Setup = () => {
                 ? "success"
                 : "failed";
     return (
-        <section className="w-full h-full overflow-hidden bg-[#EEE9DF] dark:bg-slate-950 grid grid-cols-1 grid-rows-2 md:grid-cols-2 md:grid-rows-1">
+        <section className="grid h-full w-full grid-cols-1 grid-rows-2 overflow-hidden bg-[#f6f7fb] dark:bg-[#0b1020] md:grid-cols-2 md:grid-rows-1">
 
             {/* =========================================================
                 LEFT — CAMERA PREVIEW

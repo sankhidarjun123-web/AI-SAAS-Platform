@@ -140,8 +140,8 @@ export const DashboardHome: React.FC<DashboardHomeProps> = ({
               inset-0
               bg-gradient-to-r
 
-              from-[#EEE9DF] 
-              via-[#EEE9DF]
+              from-[#f6f7fb]
+              via-[#f6f7fb]
               to-transparent
 
               dark:from-slate-950

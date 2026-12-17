@@ -3,8 +3,8 @@ import { FilePlus2, Wrench, ArrowRight } from "lucide-react";
 
 const ResumeBuilder = () => {
     return (<div className="relative">
-        <div className="absolute w-full h-full z-50 flex justify-center items-center bg-white/40 cursor-not allowed">
-            <p className="w-full text-center font-bold">We are currently working on new updates!</p>
+        <div className="absolute z-50 flex h-full min-h-screen w-full cursor-not-allowed items-center justify-center bg-white/45 px-5 backdrop-blur-[2px] dark:bg-slate-950/45">
+            <p className="max-w-md rounded-2xl border border-slate-200 bg-white/95 px-6 py-5 text-center text-sm font-semibold text-slate-700 shadow-xl shadow-slate-900/10 dark:border-white/10 dark:bg-slate-900/95 dark:text-slate-100">We are currently working on new updates!</p>
         </div>
         <section className="min-h-screen w-full px-4 py-6 sm:px-6 md:px-8 lg:px-10">
             <div className="mx-auto max-w-7xl space-y-7">

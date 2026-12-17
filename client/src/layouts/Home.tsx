@@ -33,10 +33,10 @@ const Home = () => {
 
     const page = location.pathname.split("/")[1] || "home";
     const Skeleton = locateSkeleton[page] || RealMentorSkeleton;
-    return (<section className="w-full min-h-screen overflow-hidden">
+    return (<section className="min-h-screen w-full overflow-hidden bg-[#f6f7fb] text-slate-900 dark:bg-[#0b1020] dark:text-slate-50">
         {isLoading ? <Skeleton /> : <>
         <NavBar isMobile={isMobile} setMobileMenuOpen={setMobileMenuOpen} setOpenHistory={setOpenHistory} />
-        <div className="h-16 w-full"></div>
+        <div className="h-[72px] w-full"></div>
         <Outlet context={{ mobileMenuOpen, setMobileMenuOpen, openHistory, mobileWidth: isMobile }} />
         </>}
     </ section>)

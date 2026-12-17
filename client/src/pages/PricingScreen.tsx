@@ -32,8 +32,8 @@ export default function PricingScreen() {
                 min-h-screen
                 overflow-hidden
 
-                bg-slate-50
-                dark:bg-slate-950
+                bg-[#f6f7fb]
+                dark:bg-[#0b1020]
 
                 text-slate-900
                 dark:text-slate-100
@@ -72,13 +72,13 @@ export default function PricingScreen() {
                         rounded-full
 
                         bg-gradient-to-br
-                        from-amber-300/15
-                        via-orange-300/10
-                        to-yellow-300/10
+                        from-violet-300/15
+                        via-indigo-300/10
+                        to-cyan-300/10
 
-                        dark:from-amber-500/10
-                        dark:via-orange-500/5
-                        dark:to-yellow-500/5
+                        dark:from-violet-500/10
+                        dark:via-indigo-500/5
+                        dark:to-cyan-500/5
 
                         blur-[140px]
                     "
@@ -96,8 +96,8 @@ export default function PricingScreen() {
 
                         rounded-full
 
-                        bg-amber-300/10
-                        dark:bg-amber-500/5
+                        bg-violet-300/10
+                        dark:bg-violet-500/5
 
                         blur-[100px]
                     "
@@ -115,8 +115,8 @@ export default function PricingScreen() {
 
                         rounded-full
 
-                        bg-orange-300/10
-                        dark:bg-orange-500/5
+                        bg-cyan-300/10
+                        dark:bg-cyan-500/5
 
                         blur-[100px]
                     "
@@ -155,11 +155,11 @@ export default function PricingScreen() {
                         rounded-full
 
                         border
-                        border-amber-300
-                        dark:border-amber-500/30
+                        border-violet-300
+                        dark:border-violet-500/30
 
-                        bg-amber-50
-                        dark:bg-amber-500/10
+                        bg-violet-50
+                        dark:bg-violet-500/10
 
                         px-4
                         py-1.5
@@ -169,8 +169,8 @@ export default function PricingScreen() {
                         uppercase
                         tracking-wider
 
-                        text-amber-700
-                        dark:text-amber-300
+                        text-violet-700
+                        dark:text-violet-300
 
                         backdrop-blur-md
                     "
@@ -227,7 +227,7 @@ export default function PricingScreen() {
 
                 {/* Pricing */}
 
-                <div className="mt-12 w-full flex items-center gap-5">
+                <div className="mt-12 flex w-full flex-col items-stretch gap-5 md:flex-row md:items-center">
                     {plans.map((plan, _) => (
                         <PaymentInfo details={plan.details} money={plan.money} current={plan.current} name={plan.name} />
                     ))}

@@ -9,16 +9,8 @@ const CommonLoader: React.FC<CommonLoaderProps> = ({ size  = 10 }) => {
     return (
         <div className="flex items-center justify-center">
             <div
-                className={`
-                    h-${size} w-${size}
-                    rounded-full
-                    border-4
-                    border-black/20
-                    border-t-black
-                    animate-spin
-                    dark:border-white/20
-                    dark:border-t-white
-                `}
+                style={{ width: `${size * 4}px`, height: `${size * 4}px` }}
+                className="animate-spin rounded-full border-4 border-slate-300 border-t-violet-600 dark:border-slate-700 dark:border-t-violet-300"
             />
         </div>
     );

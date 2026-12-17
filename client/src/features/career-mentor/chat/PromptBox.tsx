@@ -82,8 +82,8 @@ export const PromptBox: React.FC<PromptBoxProps> = ({ setNewReply, setChatError,
   }
 
   return (
-    <div className="p-4 bg-[#F5F2EA] dark:bg-[#0F172A]">
-      <div className="max-w-[850px] mx-auto border border-gray-300 dark:border-slate-600 rounded-xl bg-white dark:bg-slate-800 p-2 shadow-sm">
+    <div className="border-t border-slate-200/60 bg-white/75 p-4 backdrop-blur-xl dark:border-white/10 dark:bg-slate-950/70">
+      <div className="mx-auto max-w-[850px] rounded-2xl border border-slate-200 bg-white p-2 shadow-[0_8px_30px_rgba(31,41,75,.08)] transition-all focus-within:border-violet-300 focus-within:ring-4 focus-within:ring-violet-500/10 dark:border-white/10 dark:bg-slate-900">
         <textarea
           value={prompt}
           autoFocus
@@ -94,11 +94,11 @@ export const PromptBox: React.FC<PromptBoxProps> = ({ setNewReply, setChatError,
               sendPrompt();
             }
           }}
-          className="w-full bg-transparent p-2 outline-none text-black dark:text-white placeholder-gray-400 resize-none"
+          className="w-full resize-none bg-transparent p-2 text-slate-900 outline-none placeholder:text-slate-400 dark:text-white"
           placeholder="Ask Career Mentor anything..."
           rows={1}
         />
-        <div className="flex justify-between items-center px-2 pt-2 border-t border-gray-100 dark:border-slate-700">
+        <div className="flex items-center justify-between border-t border-slate-100 px-2 pt-2 dark:border-white/10">
           <div className="flex gap-2 text-gray-400">
             {/* Placeholder for Upload/Voice icons */}
             <span className="text-xs"><Plus /></span>
@@ -106,7 +106,7 @@ export const PromptBox: React.FC<PromptBoxProps> = ({ setNewReply, setChatError,
           </div>
           <button
             onClick={sendPrompt}
-            className="cursor-pointer bg-black dark:bg-white text-white dark:text-black px-4 py-1.5 rounded-lg text-sm font-medium">
+            className="common-btn cursor-pointer rounded-xl px-3 py-2 text-sm font-medium">
             <ArrowUp />
           </button>
         </div>

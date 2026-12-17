@@ -53,13 +53,13 @@ const AsideDashboard = ({
   return (
     <motion.aside
       animate={{
-        width: expanded ? "20%" : "5%",
+        width: expanded ? 260 : 72,
       }}
       transition={{
         duration: 0.3,
         ease: "easeInOut",
       }}
-      className="fixed left-0 top-16 h-full bg-[#EEE9DF] dark:bg-slate-950 p-4 flex flex-col overflow-hidden"
+      className="fixed left-0 top-[72px] z-40 h-[calc(100vh-72px)] border-r border-slate-200/70 bg-white/85 p-3 shadow-[8px_0_30px_rgba(31,41,75,.035)] backdrop-blur-xl dark:border-white/10 dark:bg-slate-950/85 sm:p-4 flex flex-col overflow-hidden"
     >
       {/* Sidebar Toggle */}
       <button
@@ -108,8 +108,8 @@ const AsideDashboard = ({
                 }
 
                 ${isActive
-                  ? "bg-black text-white dark:bg-white dark:text-black shadow-md"
-                  : "text-gray-600 dark:text-gray-300 hover:bg-black/5 dark:hover:bg-white/10"
+                ? "bg-gradient-to-r from-violet-600 to-indigo-600 text-white shadow-lg shadow-violet-500/20"
+                  : "text-slate-500 dark:text-slate-300 hover:bg-violet-50 hover:text-violet-700 dark:hover:bg-white/10"
                 }
                 `
               }

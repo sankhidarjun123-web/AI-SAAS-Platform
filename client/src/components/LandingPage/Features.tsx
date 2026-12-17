@@ -37,7 +37,7 @@ const Features = () => {
             className="
                 relative overflow-hidden
                 w-full
-                bg-white dark:bg-slate-900
+                bg-white dark:bg-slate-950
                 py-24 sm:py-28 lg:py-36
                 text-slate-900 dark:text-white
             "

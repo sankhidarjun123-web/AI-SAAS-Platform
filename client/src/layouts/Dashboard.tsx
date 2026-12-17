@@ -12,7 +12,7 @@ const Dashboard = () => {
     setMobileMenuOpen: React.Dispatch<React.SetStateAction<boolean>>;
   }>();
   return (
-    <div className="w-screen h-screen relative overflow-y-scroll">
+    <div className="relative min-h-screen w-full overflow-x-hidden bg-[#f6f7fb] dark:bg-[#0b1020]">
       <div className="sm:block hidden">
         <AsideDashboard
           expanded={expanded}
@@ -22,17 +22,17 @@ const Dashboard = () => {
 
       <motion.main
         animate={{
-          left: expanded ? "20%" : "5%",
-          width: expanded ? "80%" : "95%",
+          left: expanded ? 260 : 72,
+          width: expanded ? "calc(100% - 260px)" : "calc(100% - 72px)",
         }}
         transition={{
           duration: 0.3,
           ease: "easeInOut",
         }}
-        className="absolute top-5 h-full bg-[#EEE9DF] dark:bg-slate-950"
-        style={{ width: expanded ? "80%" : "95%" }}
+        className="dashboard-main absolute top-0 min-h-full bg-[#f6f7fb] dark:bg-[#0b1020]"
+        style={{ width: expanded ? "calc(100% - 260px)" : "calc(100% - 72px)" }}
       >
-        <div className="w-full h-full bg-[#F5F2EA] dark:bg-slate-900" style={{ scrollbarWidth: "-moz-initial" }}>
+        <div className="min-h-screen w-full bg-[#f6f7fb] dark:bg-[#0b1020]" style={{ scrollbarWidth: "-moz-initial" }}>
           {mobileMenuOpen ? (
             <MobileNav navItems={navOptions} setMobileMenuOpen={setMobileMenuOpen} />
           ) : <>

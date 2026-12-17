@@ -625,7 +625,7 @@ const InterviewScreen = () => {
     w-full
     flex-col
     overflow-hidden
-    bg-[#EEE9DF]
+    bg-[#f6f7fb]
     text-zinc-900
     dark:bg-zinc-950
     dark:text-zinc-100
@@ -653,7 +653,7 @@ const InterviewScreen = () => {
                     justify-between
                     border-b
                     border-zinc-200/80
-                    bg-[#EEE9DF]
+                    bg-[#f6f7fb]
                     px-5
                     sm:px-7
                     dark:border-zinc-800/80
@@ -1272,7 +1272,7 @@ const InterviewScreen = () => {
                     justify-center
                     border-t
                     border-zinc-200/80
-                    bg-[#EEE9DF]
+                    bg-[#f6f7fb]
                     px-3
                     dark:border-zinc-800/80
                     dark:bg-zinc-950

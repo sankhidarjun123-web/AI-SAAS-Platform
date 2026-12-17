@@ -19,7 +19,7 @@ export const Error = () => {
     const isNotFound = errorStatus === 404;
 
     return (
-        <main className="relative min-h-screen overflow-hidden bg-[#EEE9DF] text-zinc-900 dark:bg-zinc-950 dark:text-zinc-100">
+        <main className="relative min-h-screen overflow-hidden bg-[#f6f7fb] text-zinc-900 dark:bg-[#0b1020] dark:text-zinc-100">
 
             {/* Background decoration */}
             <div className="pointer-events-none absolute inset-0 overflow-hidden">

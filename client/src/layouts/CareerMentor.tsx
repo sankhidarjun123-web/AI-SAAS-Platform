@@ -95,7 +95,7 @@ const CareerMentor: React.FC = () => {
   }, [location.state?.pendingMessage]);
 
   return (
-    <div className="flex h-[calc(100vh-4rem)] w-full bg-[#F5F2EA] dark:bg-[#0F172A] overflow-hidden">
+    <div className="flex h-[calc(100vh-4.5rem)] w-full overflow-hidden bg-[#f6f7fb] dark:bg-[#0b1020]">
       <ChatArea
         openHistory={openHistory}
         mobileWidth={mobileWidth}

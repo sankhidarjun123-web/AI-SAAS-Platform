@@ -63,7 +63,7 @@ const DropDown = ({ children, options, grandParentRef }: DropDownProps) => {
             createPortal(
                 <ul
                     ref={dropdownRef}
-                    className="absolute bg-[#EEE9DF] dark:bg-slate-950 flex flex-col gap-2 p-2 rounded-sm min-h-10 shadow-sm"
+                    className="absolute z-50 flex min-h-10 flex-col gap-2 rounded-xl border border-slate-200 bg-white/95 p-2 shadow-xl shadow-slate-900/10 backdrop-blur-xl dark:border-white/10 dark:bg-slate-900/95"
                     style={{
                         top: childHeight + 8,
                         right: 2,

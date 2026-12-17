@@ -51,7 +51,7 @@ export const Sidebar: React.FC<SidebarProps> = ({ currentChat }) => {
         duration: 0.25,
         ease: "easeInOut",
       }}
-      className={`${expanded ? "w-64" : "w-10"} border-r border-gray-200 dark:border-slate-700 flex flex-col p-4 bg-white dark:bg-[#0F172A]`}>
+      className={`${expanded ? "w-64" : "w-10"} flex flex-col border-r border-slate-200/70 bg-white/85 p-4 backdrop-blur-xl dark:border-white/10 dark:bg-slate-950/85`}>
       <div className={`mb-6 flex items-center ${!expanded && "flex-col-reverse gap-6"} justify-between`}>
         <h2 className={`${!expanded && "hidden"} font-semibold text-lg text-black dark:text-white`}>Career Mentor</h2>
 
@@ -74,7 +74,7 @@ export const Sidebar: React.FC<SidebarProps> = ({ currentChat }) => {
 
       <Link
         to="/career-mentor"
-        className={`${expanded ? "flex gap-2 items-center" : "hidden"} cursor-pointer w-full py-2 px-4 mb-6 bg-black dark:bg-white text-white dark:text-black rounded-md text-sm font-medium hover:opacity-90 transition-opacity`}>
+        className={`${expanded ? "flex gap-2 items-center" : "hidden"} common-btn mb-6 w-full cursor-pointer rounded-xl px-4 py-2.5 text-sm font-medium`}>
         <SquarePen />
         New Chat
       </Link>

@@ -2,151 +2,66 @@
 @import "tailwindcss";
 @custom-variant dark (&:where(.dark, .dark *));
 
-html {
-  scrollbar-color: #000000 #ffffff; /* format: thumb (black) track (white) */
-  scrollbar-width: thin;
+:root {
+  color-scheme: light;
+  font-family: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  --page: #f6f7fb;
+  --surface: #ffffff;
+  --ink: #171b2d;
+  --muted: #70778b;
+  --line: rgba(36, 46, 76, .10);
+  --brand: #6257e8;
+  --brand-strong: #5146d8;
+  --brand-soft: #eeedff;
+  --accent: #13b8a6;
 }
 
-
-html.dark {
-  scrollbar-color: #ffffff #000000;
-  scrollbar-width: thin;
+:root.dark {
+  color-scheme: dark;
+  --page: #0b1020;
+  --surface: #11182a;
+  --ink: #f3f5fc;
+  --muted: #a0a8bc;
+  --line: rgba(205, 215, 255, .12);
+  --brand: #978dff;
+  --brand-strong: #b1aaff;
+  --brand-soft: rgba(119, 105, 255, .16);
+  --accent: #42d7c1;
 }
 
-body {
-  font-family: 'Inter', sans-serif;
-  background-color: #F5F2EA;
-  color: #000000;
+html { scroll-behavior: smooth; scrollbar-color: #a5a9bd transparent; scrollbar-width: thin; }
+body { min-width: 320px; margin: 0; background: var(--page); color: var(--ink); font-family: 'Inter', ui-sans-serif, system-ui, sans-serif; transition: background-color .25s ease, color .25s ease; }
+button, a, input, select, textarea { -webkit-tap-highlight-color: transparent; }
+button, [role="button"] { cursor: pointer; }
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 3px solid color-mix(in srgb, var(--brand) 55%, transparent); outline-offset: 3px; }
+::selection { background: color-mix(in srgb, var(--brand) 24%, white); color: var(--ink); }
+
+.sudden-appear { transition: opacity .45s ease, transform .45s cubic-bezier(.2,.7,.2,1); }
+.showing { opacity: 1; transform: translateY(0); }
+.not-showing { opacity: 0; transform: translateY(1rem); }
+.common-btn { background: linear-gradient(135deg, #7468f2, #5146d8); color: white; border: 1px solid rgba(255,255,255,.18); box-shadow: 0 8px 22px rgba(84, 72, 221, .24); transition: transform .2s ease, box-shadow .2s ease, filter .2s ease; cursor: pointer; }
+.common-btn:hover { filter: brightness(1.07); box-shadow: 0 12px 30px rgba(84, 72, 221, .32); transform: translateY(-2px); }
+.common-btn:active { transform: translateY(0) scale(.98); }
+.light-btn { background: var(--surface); color: var(--ink); border: 1px solid var(--line); box-shadow: 0 2px 8px rgba(30, 39, 70, .06); transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease; }
+.light-btn:hover { border-color: color-mix(in srgb, var(--brand) 35%, var(--line)); box-shadow: 0 10px 28px rgba(30, 39, 70, .1); transform: translateY(-2px); }
+
+@keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+@keyframes marquee-reverse { from { transform: translateX(-50%); } to { transform: translateX(0); } }
+@keyframes float { 0%,100% { transform: translate3d(0,0,0); } 50% { transform: translate3d(0,-10px,0); } }
+@keyframes soft-pulse { 0%,100% { opacity: .55; transform: scale(.98); } 50% { opacity: .85; transform: scale(1.04); } }
+.animate-marquee { animation: marquee 32s linear infinite; }
+.animate-marquee-reverse { animation: marquee-reverse 32s linear infinite; }
+.animate-float { animation: float 6s ease-in-out infinite; }
+.animate-soft-pulse { animation: soft-pulse 8s ease-in-out infinite; }
+.dashboard-main { transition: background-color .25s ease; }
+
+@media (max-width: 639px) {
+  .dashboard-main { left: 0 !important; width: 100% !important; }
 }
 
-.dark body {
-  background-color: #0F172A;
-  color: #ffffff; /* White background for the track */
-
-}
-
-/*visibility changing animation for different elements*/
-.sudden-appear {
-  transition-property: all;
-  transition-duration: 1.5s;
-  transition-timing-function: ease-out;
-}
-
-.showing {
-  opacity: 1;
-  transform: translateY(0);
-}
-
-.not-showing {
-  opacity: 0;
-  transform: translateY(1rem);
-}
-
-
-/* common colored button properties in the app */
-.common-btn {
-    background: linear-gradient(
-        to bottom,
-        #facc15,
-        #eab308,
-        #ca8a04
-    );
-
-    border: 1px solid rgba(253, 224, 71, 0.8);
-
-    transition: all 150ms ease-out;
-
-    cursor: pointer;
-}
-
-/* Hover */
-
-.common-btn:hover {
-    background: linear-gradient(
-        to bottom,
-        #fde047,
-        #facc15,
-        #eab308
-    );
-
-    border-color: #fef08a;
-
-    box-shadow: 0 0 10px rgba(253, 224, 71, 0.65);
-}
-
-/* Active / Clicked */
-
-.common-btn:active {
-    background: linear-gradient(
-        to bottom,
-        #fef08a,
-        #fde047,
-        #facc15
-    );
-
-    border-color: #fef9c3;
-
-    box-shadow: 0 0 14px rgba(253, 224, 71, 0.9);
-
-    transform: scale(0.97);
-}
-
-
-.light-btn {
-    background: #FFFCF7;
-    color: #2A241F;
-
-    border: 1px solid #D6CFC4;
-
-    /* Permanent glow */
-    box-shadow:
-        0 0 8px rgba(255, 255, 255, 0.8),
-        0 0 20px rgba(255, 248, 220, 0.4);
-
-    transition: all 0.2s ease;
-}
-
-.light-btn:hover {
-    box-shadow:
-        0 0 12px rgba(255, 255, 255, 1),
-        0 0 30px rgba(255, 248, 220, 0.6);
-
-    transform: translateY(-1px);
-}
-
-.light-btn:active {
-    transform: scale(0.98);
-
-    box-shadow:
-        0 0 6px rgba(255, 255, 255, 0.7),
-        0 0 15px rgba(255, 248, 220, 0.3);
-}
-
-
-@keyframes marquee {
-    from {
-        transform: translateX(0);
-    }
-
-    to {
-        transform: translateX(-50%);
-    }
-}
-
-@keyframes marquee-reverse {
-    from {
-        transform: translateX(-50%);
-    }
-
-    to {
-        transform: translateX(0);
-    }
-}
-
-.animate-marquee {
-    animation: marquee 25s linear infinite;
-}
-
-.animate-marquee-reverse {
-    animation: marquee-reverse 25s linear infinite;
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }

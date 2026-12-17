@@ -50,18 +50,18 @@ const PaymentInfo: React.FC<PaymentInfoProps> = ({
                 ${
                     current
                         ? `
-                            border-yellow-400/40
+                            border-violet-400/40
                             bg-gradient-to-br
-                            from-yellow-400/20
-                            via-yellow-200/10
+                            from-violet-400/20
+                            via-indigo-200/10
                             to-transparent
-                            shadow-[0_20px_60px_rgba(250,204,21,0.12)]
+                            shadow-[0_20px_60px_rgba(99,82,234,0.14)]
                         `
                         : `
                             border-slate-200
                             bg-white/70
-                            hover:border-yellow-400/40
-                            hover:shadow-[0_15px_45px_rgba(250,204,21,0.08)]
+                            hover:border-violet-400/40
+                            hover:shadow-[0_15px_45px_rgba(99,82,234,0.12)]
                             dark:border-slate-800
                             dark:bg-slate-950/60
                         `
@@ -78,7 +78,7 @@ const PaymentInfo: React.FC<PaymentInfoProps> = ({
                             absolute -right-24 -top-24
                             h-72 w-72
                             rounded-full
-                            bg-yellow-400/20
+                            bg-violet-400/20
                             blur-3xl
                         "
                     />
@@ -89,7 +89,7 @@ const PaymentInfo: React.FC<PaymentInfoProps> = ({
                             absolute -bottom-32 -left-24
                             h-64 w-64
                             rounded-full
-                            bg-amber-300/10
+                            bg-indigo-300/10
                             blur-3xl
                         "
                     />
@@ -103,7 +103,7 @@ const PaymentInfo: React.FC<PaymentInfoProps> = ({
                         absolute left-0 right-0 top-0 h-[2px]
                         bg-gradient-to-r
                         from-transparent
-                        via-yellow-400
+                        via-violet-400
                         to-transparent
                     "
                 />

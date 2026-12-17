@@ -12,12 +12,12 @@ const EndScreen = () => {
     },[]);
     return (
 
-        <div className="min-h-screen w-full flex items-center justify-center bg-slate-200 dark:bg-slate-950 px-4">
+        <div className="relative flex min-h-screen w-full items-center justify-center overflow-hidden bg-[#f6f7fb] px-4 dark:bg-[#0b1020]">
 
-            <div className="w-full max-w-lg rounded-2xl border border-slate-300 dark:border-slate-800 bg-slate-200 dark:bg-slate-900 p-8 text-center shadow-2xl">
+            <div className="w-full max-w-lg rounded-[2rem] border border-slate-200 bg-white p-8 text-center shadow-[0_30px_90px_-30px_rgba(31,41,75,.25)] dark:border-white/10 dark:bg-slate-900 sm:p-10">
 
                 {/* Success Icon */}
-                <div className="mx-auto mb-6 flex h-20 w-20 items-center justify-center rounded-full dark:bg-green-500/10">
+                <div className="mx-auto mb-6 flex h-20 w-20 items-center justify-center rounded-3xl bg-emerald-50 dark:bg-emerald-400/10">
                     <CheckCircle2
                         size={48}
                         className="text-green-500"
@@ -25,7 +25,7 @@ const EndScreen = () => {
                 </div>
 
                 {/* Heading */}
-                <h1 className="text-3xl font-bold dark:text-white">
+                <h1 className="text-3xl font-bold tracking-tight text-slate-900 dark:text-white">
                     Interview Completed
                 </h1>
 
@@ -42,18 +42,14 @@ const EndScreen = () => {
                 {/* Button */}
                 <button
                     onClick={() => navigate("/")}
-                    className="
+                        className="common-btn
                         mt-8
                         cursor-pointer
                         w-full
                         rounded-xl
-                        bg-blue-600
                         px-6
                         py-3
                         font-medium
-                        dark:text-white
-                        transition
-                        hover:bg-blue-700
                         active:scale-[0.98]
                     "
                 >

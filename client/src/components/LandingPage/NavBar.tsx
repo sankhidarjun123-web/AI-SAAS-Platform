@@ -26,7 +26,7 @@ const NavBar = ({ isMobile, setMobileMenuOpen, setOpenHistory }: { isMobile: boo
     const dipatch = useDispatch();
 
     return (
-        <nav ref={grandParentRef} className="fixed bg-[#EEE9DF] dark:bg-slate-950 z-50 top-0 left-0 w-full h-16 px-10 flex items-center gap-10">
+        <nav ref={grandParentRef} className="fixed z-50 top-0 left-0 flex h-[72px] w-full items-center border-b border-slate-200/70 bg-white/85 px-4 shadow-[0_8px_30px_rgba(31,41,75,.04)] backdrop-blur-xl transition-colors dark:border-white/10 dark:bg-slate-950/80 sm:px-7 lg:px-10">
 
             <Link
                 to="/"
@@ -43,7 +43,7 @@ const NavBar = ({ isMobile, setMobileMenuOpen, setOpenHistory }: { isMobile: boo
                     {/* Desktop */}
                     <img
                         src={mode !== "dark" ? AppIconBig : AppIconBigDark}
-                        className="hidden md:block h-20 w-auto transition-transform duration-200 group-hover:scale-[1.02]"
+                        className="hidden md:block h-12 w-auto transition-transform duration-200 group-hover:scale-[1.02]"
                         alt="Real Mentor AI"
                     />
                 </div>
@@ -75,7 +75,7 @@ const NavBar = ({ isMobile, setMobileMenuOpen, setOpenHistory }: { isMobile: boo
             </Link>
 
 
-            <div className="absolute right-4 flex gap-5">
+            <div className="ml-auto flex items-center gap-2 sm:gap-4">
                 <SubscribeBtn />
                 {!isAuthenticated && <div onClick={() => navigate("/login", {
                     state: { backgroundLocation: location }

@@ -9,10 +9,10 @@ export default function SettingsPage() {
     );
 
     return (
-        <div className="min-h-screen w-full bg-[#EEE9DF] p-4 pt-24 text-slate-900 dark:bg-slate-950 dark:text-slate-50 md:p-8 md:pt-28">
+        <div className="min-h-screen w-full bg-[#f6f7fb] p-4 pt-24 text-slate-900 dark:bg-[#0b1020] dark:text-slate-50 md:p-8 md:pt-28">
             <div className="mx-auto w-full max-w-5xl">
                 <div className="mb-6">
-                    <h1 className="text-3xl font-extrabold tracking-tight text-slate-900 dark:text-white">
+                    <h1 className="text-3xl font-bold tracking-[-.04em] text-slate-900 dark:text-white">
                         Settings
                     </h1>
 

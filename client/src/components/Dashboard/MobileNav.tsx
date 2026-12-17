@@ -25,8 +25,8 @@ const MobileNav: React.FC<MobileNavProps> = ({ navItems, setMobileMenuOpen }) =>
 
                                     ${
                                         isActive
-                                            ? "bg-black text-white dark:bg-white dark:text-black shadow-md"
-                                            : "text-gray-600 dark:text-gray-300 hover:bg-black/5 dark:hover:bg-white/10"
+                                            ? "bg-gradient-to-r from-violet-600 to-indigo-600 text-white shadow-lg shadow-violet-500/20"
+                                            : "text-slate-500 dark:text-slate-300 hover:bg-violet-50 hover:text-violet-700 dark:hover:bg-white/10"
                                     }
                                 `}
                             >

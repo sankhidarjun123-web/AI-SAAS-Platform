@@ -5,7 +5,7 @@ import { reviews, type Reviews } from "../../data/reviews";
 
 const HeadProof = () => {
     return (
-        <div className="w-full bg-cyan-200 dark:bg-cyan-800 py-16 px-4">
+        <div className="w-full border-y border-slate-200/70 bg-gradient-to-br from-violet-50 via-white to-cyan-50 py-16 px-4 dark:border-white/10 dark:from-slate-950 dark:via-slate-900 dark:to-indigo-950/50">
             <motion.div
                 className="max-w-3xl mx-auto flex flex-col items-center text-center"
                 initial={{

@@ -67,12 +67,11 @@ const DropResume: React.FC = () => {
         onDragLeave={() => setDragging(false)}
         onDrop={handleDrop}
         onClick={() => inputRef.current?.click()}
-        className={`w-full max-w-3xl rounded-3xl border-2 border-dashed cursor-pointer overflow-hidden transition-all duration-300 shadow-lg
-        bg-white dark:bg-zinc-900
-        border-gray-300 dark:border-zinc-700
+        className={`w-full max-w-3xl cursor-pointer overflow-hidden rounded-[1.75rem] border-2 border-dashed bg-white shadow-[0_20px_70px_rgba(31,41,75,.09)] transition-all duration-300 dark:bg-slate-900
+        border-slate-200 dark:border-white/10
         ${dragging
-            ? "scale-[1.02] bg-gray-100 dark:bg-zinc-800"
-            : "hover:bg-gray-100 dark:hover:bg-zinc-800"
+            ? "scale-[1.01] border-violet-400 bg-violet-50 dark:bg-violet-400/10"
+            : "hover:border-violet-300 hover:bg-slate-50 dark:hover:bg-white/[.04]"
           }`}
       >
         <input
@@ -89,10 +88,10 @@ const DropResume: React.FC = () => {
 
         {!file ? (
           <div className="flex flex-col items-center justify-center text-center py-16 px-8">
-            <div className="bg-gray-200 dark:bg-zinc-800 p-6 rounded-full mb-6">
+            <div className="mb-6 rounded-2xl bg-violet-50 p-6 text-violet-700 dark:bg-violet-400/10 dark:text-violet-300">
               <UploadCloud
                 size={52}
-                className="text-gray-700 dark:text-gray-300"
+                className="text-violet-600 dark:text-violet-300"
               />
             </div>
 
@@ -105,7 +104,7 @@ const DropResume: React.FC = () => {
               to browse your computer.
             </p>
 
-            <div className="mt-8 bg-black dark:bg-white text-white dark:text-black px-8 py-3 rounded-xl font-semibold shadow-md transition hover:opacity-90">
+            <div className="common-btn mt-8 rounded-xl px-8 py-3 font-semibold">
               Choose PDF
             </div>
 
@@ -159,7 +158,7 @@ const DropResume: React.FC = () => {
                   handleSubmit();
                 }}
                 disabled={loading}
-                className={`w-full bg-black dark:bg-white text-white dark:text-black py-3 ${loading && "bg-slate-700 dark:bg-slate-300"} rounded-xl font-semibold shadow-md transition hover:opacity-90 cursor-pointer`}
+                className={`common-btn w-full rounded-xl py-3 font-semibold cursor-pointer ${loading ? "opacity-70" : ""}`}
               >
                 {loading ? "Analyzing..." : "Submit Resume"}
               </button>

@@ -8,9 +8,9 @@ const LoginBtn = () => {
                 gap-2
                 items-center
                 h-10
-                p-1.5
+                px-4
                 cursor-pointer
-                rounded-sm
+                rounded-xl
                 text-sm
                 font-medium
 

@@ -5,6 +5,7 @@ import { createRoot } from "react-dom/client";
 import { AuthProvider } from "./context/AuthContext";
 import { DashboardProvider } from "./context/DashboardContext";
 import "./index.css";
+import "@fontsource/inter";
 import App from "./App";
 import { store } from "./store/store";
 
@@ -18,7 +19,7 @@ createRoot(document.getElementById("root")!).render(
           cssLayerName: "clerk",
 
           variables: {
-            colorPrimary: "#f59e0b",
+            colorPrimary: "#6257e8",
             colorForeground: "#0f172a",
             colorBackground: "#ffffff",
           },
