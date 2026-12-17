@@ -36,7 +36,7 @@ const LandingPage = () => {
     return (
         <section
             className="relative w-full min-h-screen
-            dark:bg-slate-900
+            bg-[#fffdf8] dark:bg-[#11120f]
             dark:text-slate-50
             grid"
         >

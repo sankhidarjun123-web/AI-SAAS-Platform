@@ -5,7 +5,7 @@ import { reviews, type Reviews } from "../../data/reviews";
 
 const HeadProof = () => {
     return (
-        <div className="w-full border-y border-slate-200/70 bg-gradient-to-br from-violet-50 via-white to-cyan-50 py-16 px-4 dark:border-white/10 dark:from-slate-950 dark:via-slate-900 dark:to-indigo-950/50">
+        <div className="w-full border-y border-amber-100 bg-gradient-to-br from-amber-50 via-white to-orange-50 py-16 px-4 dark:border-white/10 dark:from-stone-950 dark:via-stone-900 dark:to-amber-950/20">
             <motion.div
                 className="max-w-3xl mx-auto flex flex-col items-center text-center"
                 initial={{
@@ -35,10 +35,10 @@ const HeadProof = () => {
                         font-semibold
                         uppercase
                         tracking-wider
-                        text-cyan-700
-                        dark:text-cyan-300
-                        bg-cyan-100
-                        dark:bg-cyan-900/30
+                        text-amber-800
+                        dark:text-amber-200
+                        bg-amber-100
+                        dark:bg-amber-900/30
                     "
                 >
                     Customer Reviews
@@ -163,8 +163,8 @@ const ReviewSection = () => {
                             p-5
                             shadow-sm
                             hover:shadow-xl
-                            hover:border-cyan-300/70
-                            dark:hover:border-cyan-500/40
+                            hover:border-amber-300/70
+                            dark:hover:border-amber-500/40
                             transition-all
                             duration-300
                         "
@@ -181,9 +181,9 @@ const ReviewSection = () => {
                                 duration-300
                                 pointer-events-none
                                 bg-gradient-to-br
-                                from-cyan-400/5
+                                from-amber-400/5
                                 via-transparent
-                                to-blue-500/5
+                                to-orange-500/5
                             "
                         />
 
@@ -196,9 +196,9 @@ const ReviewSection = () => {
                                     rounded-full
                                     p-[2px]
                                     bg-gradient-to-br
-                                    from-cyan-400
-                                    via-blue-400
-                                    to-purple-400
+                                    from-amber-400
+                                    via-orange-400
+                                    to-yellow-400
                                 "
                             >
                                 <img
@@ -302,8 +302,8 @@ const ReviewSection = () => {
                                     font-medium
                                     uppercase
                                     tracking-wider
-                                    text-cyan-600
-                                    dark:text-cyan-400
+                                    text-amber-700
+                                    dark:text-amber-300
                                 "
                             >
                                 Verified User
@@ -320,7 +320,7 @@ const SocialProof = () => {
 
 
     return (
-        <section className="w-full flex flex-col justify-center items-center min-h-[800px]">
+        <section id="reviews" className="w-full flex flex-col justify-center items-center min-h-[800px] bg-[#fffdf8] dark:bg-[#11120f]">
             <HeadProof />
 
             <ReviewSection />

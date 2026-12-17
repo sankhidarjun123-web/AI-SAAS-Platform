@@ -1,409 +1,74 @@
-import { featureOne, featureTwo, featureThree } from '../../assets/images';
+import { ArrowRight, AudioLines, BriefcaseBusiness, FileCheck2, FileText, MessageCircle, Mic2, Sparkles } from "lucide-react";
+import { Link } from "react-router-dom";
+import { ATS, Meeting, Mock, Offer } from "../../assets/images";
 
-const Features = () => {
-    const features = [
-        {
-            number: "01",
-            title: "Everything You Need, In One Place",
-            description:
-                "Bring your workflow, ideas, and productivity together in one beautifully designed experience. No more jumping between different tools.",
-            image: featureOne,
-            tag: "Powerful Workspace",
-            reverse: false,
-        },
-        {
-            number: "02",
-            title: "Built To Keep You In Flow",
-            description:
-                "A clean and intelligent interface designed around the way you actually work. Stay focused, move faster, and get more done.",
-            image: featureTwo,
-            tag: "Smart Experience",
-            reverse: true,
-        },
-        {
-            number: "03",
-            title: "Simple On The Surface. Powerful Within.",
-            description:
-                "Everything feels simple when you use it, while powerful features work quietly behind the scenes to give you complete control.",
-            image: featureThree,
-            tag: "Advanced Technology",
-            reverse: false,
-        },
-    ];
+const journeys = [
+    {
+        number: "01", eyebrow: "A stronger first impression", title: "Make your resume work harder.",
+        description: "Get clear, role-aware feedback on your resume. Find gaps, sharpen your language, and build a version that is ready to send.",
+        image: ATS, imageAlt: "Resume analysis preview", path: "/dashboard/resume-analyzer", action: "Analyze your resume", icon: FileText, points: ["ATS compatibility insights", "Skills and keyword suggestions", "Resume builder to polish your story"],
+    },
+    {
+        number: "02", eyebrow: "Practice with purpose", title: "Walk into interviews prepared.",
+        description: "Rehearse with realistic AI interviews, get feedback on your answers, and see where you can be more clear and confident.",
+        image: Meeting, imageAlt: "Interview practice session", path: "/dashboard/mock-interview", action: "Practice an interview", icon: Mic2, points: ["Role-specific interview sessions", "Feedback on every answer", "Review progress across sessions"],
+    },
+    {
+        number: "03", eyebrow: "Your personal career guide", title: "Get unstuck, one question at a time.",
+        description: "Talk through career decisions, applications, and next steps with an AI mentor that helps turn big questions into a practical plan.",
+        image: Offer, imageAlt: "Career planning and guidance", path: "/career-mentor", action: "Talk to your mentor", icon: MessageCircle, points: ["Explore roles and career paths", "Get help with applications", "Turn goals into next steps"],
+    },
+    {
+        number: "04", eyebrow: "Keep learning as you go", title: "Build confidence through practice.",
+        description: "Prepare for technical assessments with focused mock tests, learn from your results, and make your next practice session count.",
+        image: Mock, imageAlt: "Mock assessment practice", path: "/dashboard/mock-interview", action: "Explore practice tools", icon: AudioLines, points: ["Practice common question formats", "Understand strengths and gaps", "Keep your preparation moving"],
+    },
+];
 
-    return (
-        <section
-            id="features"
-            className="
-                relative overflow-hidden
-                w-full
-                bg-white dark:bg-slate-950
-                py-24 sm:py-28 lg:py-36
-                text-slate-900 dark:text-white
-            "
-        >
-            {/* Background decorations */}
-            <div className="absolute -top-32 -left-32 w-96 h-96 rounded-full bg-violet-500/10 blur-3xl pointer-events-none" />
-            <div className="absolute top-1/2 -right-40 w-[500px] h-[500px] rounded-full bg-blue-500/10 blur-3xl pointer-events-none" />
-            <div className="absolute bottom-0 left-1/3 w-96 h-96 rounded-full bg-pink-500/5 blur-3xl pointer-events-none" />
+const Features = () => (
+    <section id="features" className="relative overflow-hidden bg-white py-20 text-stone-900 dark:bg-[#171813] dark:text-white sm:py-28">
+        <div className="pointer-events-none absolute -right-48 top-40 h-[450px] w-[450px] rounded-full bg-amber-300/10 blur-[100px]" />
+        <div className="relative mx-auto max-w-7xl px-5 sm:px-8">
+            <header className="mx-auto mb-16 max-w-3xl text-center sm:mb-20">
+                <span className="inline-flex items-center gap-2 rounded-full border border-amber-200 bg-amber-50 px-3.5 py-2 text-xs font-bold text-amber-800 dark:border-amber-300/15 dark:bg-amber-300/10 dark:text-amber-200"><Sparkles size={14} /> YOUR CAREER TOOLKIT</span>
+                <h2 className="mt-5 text-4xl font-extrabold leading-[1.08] tracking-tight sm:text-5xl lg:text-6xl">Everything you need for <span className="text-amber-500 dark:text-amber-300">what’s next.</span></h2>
+                <p className="mx-auto mt-5 max-w-2xl text-base leading-7 text-stone-600 dark:text-stone-300 sm:text-lg">From the first draft of your resume to the final round interview, find useful tools for every step of your career journey.</p>
+            </header>
 
-            <div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-8">
-
-                {/* Section Header */}
-                <div className="max-w-3xl mx-auto text-center mb-24 lg:mb-32">
-
-                    <div
-                        className="
-                            inline-flex items-center gap-2
-                            px-4 py-2 mb-6
-                            rounded-full
-                            border border-slate-200 dark:border-slate-700
-                            bg-slate-50 dark:bg-slate-800/70
-                            text-sm font-medium
-                            text-slate-600 dark:text-slate-300
-                        "
-                    >
-                        <span className="w-2 h-2 rounded-full bg-violet-500 animate-pulse" />
-                        Powerful Features
-                    </div>
-
-                    <h2
-                        className="
-                            text-4xl sm:text-5xl lg:text-6xl
-                            font-bold tracking-tight
-                            leading-[1.05]
-                        "
-                    >
-                        Everything you need.
-                        <span
-                            className="
-                                block
-                                bg-gradient-to-r
-                                from-violet-600 via-blue-600 to-cyan-500
-                                bg-clip-text text-transparent
-                            "
-                        >
-                            Nothing you don't.
-                        </span>
-                    </h2>
-
-                    <p
-                        className="
-                            mt-7
-                            text-lg sm:text-xl
-                            leading-relaxed
-                            text-slate-500 dark:text-slate-400
-                        "
-                    >
-                        Designed to make complicated things feel simple.
-                        Explore the features that make our platform different.
-                    </p>
-                </div>
-
-
-                {/* Features */}
-                <div className="space-y-28 lg:space-y-40">
-
-                    {features.map((feature) => (
-                        <div
-                            key={feature.number}
-                            className={`
-                                group
-                                flex flex-col
-                                ${
-                                    feature.reverse
-                                        ? "lg:flex-row-reverse"
-                                        : "lg:flex-row"
-                                }
-                                items-center
-                                gap-12 lg:gap-20
-                            `}
-                        >
-
-                            {/* Image */}
-                            <div className="w-full lg:w-1/2">
-                                <div className="relative">
-
-                                    {/* Glow */}
-                                    <div
-                                        className="
-                                            absolute
-                                            inset-10
-                                            rounded-[2rem]
-                                            bg-gradient-to-r
-                                            from-violet-500/20
-                                            to-blue-500/20
-                                            blur-3xl
-                                            opacity-70
-                                            group-hover:opacity-100
-                                            transition-opacity duration-700
-                                        "
-                                    />
-
-                                    {/* Image container */}
-                                    <div
-                                        className="
-                                            relative
-                                            overflow-hidden
-                                            rounded-3xl
-                                            border
-                                            border-slate-200/80
-                                            dark:border-slate-700
-                                            bg-slate-100
-                                            dark:bg-slate-800
-                                            shadow-2xl
-                                            shadow-slate-900/10
-                                            dark:shadow-black/30
-                                            transition-all duration-500
-                                            group-hover:-translate-y-2
-                                            group-hover:shadow-3xl
-                                        "
-                                    >
-                                        <img
-                                            src={feature.image}
-                                            alt={feature.title}
-                                            className="
-                                                w-full
-                                                h-auto
-                                                object-cover
-                                                transition-transform
-                                                duration-700
-                                                group-hover:scale-[1.03]
-                                            "
-                                        />
-
-                                        {/* Image overlay */}
-                                        <div
-                                            className="
-                                                absolute inset-0
-                                                bg-gradient-to-t
-                                                from-black/20
-                                                via-transparent
-                                                to-transparent
-                                                pointer-events-none
-                                            "
-                                        />
-                                    </div>
-
-                                    {/* Floating number */}
-                                    <div
-                                        className="
-                                            absolute
-                                            -top-5
-                                            -left-5
-                                            lg:-left-7
-                                            flex items-center justify-center
-                                            w-14 h-14
-                                            rounded-2xl
-                                            bg-white dark:bg-slate-800
-                                            border
-                                            border-slate-200
-                                            dark:border-slate-700
-                                            shadow-xl
-                                            text-sm
-                                            font-bold
-                                            text-violet-600
-                                            dark:text-violet-400
-                                        "
-                                    >
-                                        {feature.number}
-                                    </div>
-                                </div>
+            <div className="space-y-16 sm:space-y-24">
+                {journeys.map(({ number, eyebrow, title, description, image, imageAlt, path, action, icon: Icon, points }, index) => (
+                    <article key={number} className={`grid items-center gap-8 lg:grid-cols-2 lg:gap-16 ${index % 2 ? "lg:[&>div:first-child]:order-2" : ""}`}>
+                        <div className="group relative">
+                            <div className="absolute -inset-3 rounded-[2rem] bg-amber-100/80 blur-xl transition-opacity group-hover:opacity-80 dark:bg-amber-300/10" />
+                            <div className="relative overflow-hidden rounded-[1.6rem] border border-stone-200/80 bg-stone-50 shadow-[0_18px_50px_-30px_rgba(55,45,20,.3)] dark:border-white/10 dark:bg-stone-900">
+                                <img src={image} alt={imageAlt} className="aspect-[1.38/1] w-full object-cover transition-transform duration-700 group-hover:scale-[1.025]" loading="lazy" />
+                                <div className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-black/20 to-transparent" />
+                                <span className="absolute left-4 top-4 rounded-full border border-white/80 bg-white/90 px-3 py-1.5 text-xs font-extrabold text-stone-800 shadow-sm backdrop-blur dark:border-white/10 dark:bg-stone-900/85 dark:text-white">STEP {number}</span>
                             </div>
-
-
-                            {/* Content */}
-                            <div className="w-full lg:w-1/2">
-
-                                <span
-                                    className="
-                                        inline-flex
-                                        items-center
-                                        px-3 py-1.5
-                                        rounded-full
-                                        bg-violet-50
-                                        dark:bg-violet-500/10
-                                        text-violet-600
-                                        dark:text-violet-400
-                                        text-sm
-                                        font-semibold
-                                    "
-                                >
-                                    {feature.tag}
-                                </span>
-
-                                <h3
-                                    className="
-                                        mt-5
-                                        text-3xl sm:text-4xl
-                                        lg:text-5xl
-                                        font-bold
-                                        tracking-tight
-                                        leading-tight
-                                    "
-                                >
-                                    {feature.title}
-                                </h3>
-
-                                <p
-                                    className="
-                                        mt-6
-                                        text-lg
-                                        leading-8
-                                        text-slate-500
-                                        dark:text-slate-400
-                                        max-w-xl
-                                    "
-                                >
-                                    {feature.description}
-                                </p>
-
-                                <div
-                                    className="
-                                        mt-8
-                                        flex items-center gap-3
-                                        text-sm
-                                        font-semibold
-                                        text-slate-900
-                                        dark:text-white
-                                        group/link
-                                        cursor-pointer
-                                        w-fit
-                                    "
-                                >
-                                    <span>Explore feature</span>
-
-                                    <span
-                                        className="
-                                            flex items-center justify-center
-                                            w-8 h-8
-                                            rounded-full
-                                            bg-slate-100
-                                            dark:bg-slate-800
-                                            transition-transform
-                                            duration-300
-                                            group-hover/link:translate-x-1
-                                        "
-                                    >
-                                        →
-                                    </span>
-                                </div>
-
-                            </div>
-
                         </div>
-                    ))}
-
-                </div>
-
-
-                {/* Bottom CTA */}
-                <div className="mt-32 lg:mt-40">
-
-                    <div
-                        className="
-                            relative
-                            overflow-hidden
-                            rounded-[2rem]
-                            px-8 py-14
-                            sm:px-12 sm:py-16
-                            lg:px-20 lg:py-20
-                            text-center
-                            bg-slate-950
-                            dark:bg-slate-800
-                        "
-                    >
-
-                        {/* CTA decorations */}
-                        <div
-                            className="
-                                absolute
-                                -top-32
-                                left-1/2
-                                -translate-x-1/2
-                                w-96 h-96
-                                rounded-full
-                                bg-violet-600/30
-                                blur-3xl
-                            "
-                        />
-
-                        <div
-                            className="
-                                absolute
-                                -bottom-40
-                                -right-20
-                                w-80 h-80
-                                rounded-full
-                                bg-blue-500/20
-                                blur-3xl
-                            "
-                        />
-
-                        <div className="relative z-10">
-
-                            <p
-                                className="
-                                    text-sm
-                                    font-semibold
-                                    uppercase
-                                    tracking-[0.2em]
-                                    text-violet-400
-                                "
-                            >
-                                Built for the future
-                            </p>
-
-                            <h3
-                                className="
-                                    mt-4
-                                    text-3xl sm:text-4xl lg:text-5xl
-                                    font-bold
-                                    text-white
-                                "
-                            >
-                                Ready to experience it?
-                            </h3>
-
-                            <p
-                                className="
-                                    mt-5
-                                    max-w-2xl
-                                    mx-auto
-                                    text-slate-400
-                                    text-base sm:text-lg
-                                "
-                            >
-                                Everything is designed to help you work
-                                smarter, faster, and with less friction.
-                            </p>
-
-                            <button
-                                className="
-                                    mt-8
-                                    px-7 py-3.5
-                                    rounded-xl
-                                    bg-white
-                                    text-slate-950
-                                    font-semibold
-                                    shadow-lg
-                                    transition-all duration-300
-                                    hover:-translate-y-1
-                                    hover:shadow-2xl
-                                    active:scale-95
-                                "
-                            >
-                                Get Started →
-                            </button>
-
+                        <div className="max-w-xl">
+                            <span className="inline-flex items-center gap-2 text-xs font-extrabold uppercase tracking-[.16em] text-amber-700 dark:text-amber-300"><Icon size={15} /> {eyebrow}</span>
+                            <h3 className="mt-4 text-3xl font-extrabold leading-tight tracking-tight sm:text-4xl">{title}</h3>
+                            <p className="mt-4 text-base leading-7 text-stone-600 dark:text-stone-300">{description}</p>
+                            <ul className="mt-6 space-y-3">
+                                {points.map((point) => <li key={point} className="flex items-start gap-3 text-sm font-medium text-stone-700 dark:text-stone-200"><span className="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-amber-100 text-amber-800 dark:bg-amber-300/15 dark:text-amber-200"><FileCheck2 size={12} /></span>{point}</li>)}
+                            </ul>
+                            <Link to={path} className="group/link mt-7 inline-flex items-center gap-2 rounded-lg font-bold text-stone-900 transition-colors hover:text-amber-700 dark:text-white dark:hover:text-amber-300">{action}<ArrowRight size={17} className="transition-transform group-hover/link:translate-x-1" /></Link>
                         </div>
-                    </div>
-
-                </div>
-
+                    </article>
+                ))}
             </div>
-        </section>
-    );
-};
+
+            <div className="mt-20 overflow-hidden rounded-[1.8rem] bg-[#252317] px-6 py-12 text-center text-white sm:mt-28 sm:px-12 sm:py-16 dark:bg-amber-300">
+                <div className="mx-auto max-w-2xl dark:text-stone-950">
+                    <span className="inline-flex items-center gap-2 text-xs font-extrabold uppercase tracking-[.16em] text-amber-300 dark:text-stone-700"><BriefcaseBusiness size={14} /> YOUR NEXT CHAPTER STARTS HERE</span>
+                    <h3 className="mt-4 text-3xl font-extrabold tracking-tight sm:text-4xl">Small steps. Stronger applications. Better interviews.</h3>
+                    <p className="mt-4 text-sm leading-6 text-stone-300 dark:text-stone-800 sm:text-base">Choose one thing to improve today and let Real Mentor help you take it from there.</p>
+                    <Link to="/dashboard" className="mt-7 inline-flex items-center gap-2 rounded-xl bg-amber-400 px-6 py-3.5 text-sm font-extrabold text-stone-950 shadow-lg transition hover:-translate-y-0.5 hover:bg-amber-300 dark:bg-stone-950 dark:text-white dark:hover:bg-stone-800">Get started <ArrowRight size={16} /></Link>
+                </div>
+            </div>
+        </div>
+    </section>
+);
 
 export default Features;

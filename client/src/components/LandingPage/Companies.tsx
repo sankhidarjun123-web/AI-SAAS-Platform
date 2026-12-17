@@ -8,7 +8,6 @@ const shuffle = <T,>(array: T[]): T[] => {
 export const Companies = () => {
     const row1 = useMemo(() => shuffle(CompaniesData), []);
     const row2 = useMemo(() => shuffle(CompaniesData), []);
-    const row3 = useMemo(() => shuffle(CompaniesData), []);
 
     const renderRow = (
         companies: typeof CompaniesData,
@@ -39,12 +38,15 @@ export const Companies = () => {
     };
 
     return (
-        <div className="relative w-full overflow-hidden bg-white dark:bg-slate-900">
-            <div className="flex w-full flex-col gap-12">
+        <section id="companies" className="relative w-full overflow-hidden border-y border-amber-100/80 bg-[#fffaf0] py-14 dark:border-white/10 dark:bg-[#1d1c16]">
+            <div className="mx-auto max-w-7xl px-5 text-center sm:px-8">
+                <p className="text-xs font-extrabold uppercase tracking-[.18em] text-amber-800 dark:text-amber-200">Get ready for opportunities at companies like</p>
+                <p className="mt-2 text-sm text-stone-500 dark:text-stone-400">Build the skills and confidence to take your next step.</p>
+            </div>
+            <div className="mt-8 flex w-full flex-col gap-4 opacity-75 grayscale transition hover:grayscale-0">
                 {renderRow(row1)}
                 {renderRow(row2, true)}
-                {renderRow(row3)}
             </div>
-        </div>
+        </section>
     );
 };

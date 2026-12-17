@@ -13,10 +13,10 @@
   --ink: #171b2d;
   --muted: #70778b;
   --line: rgba(36, 46, 76, .10);
-  --brand: #6257e8;
-  --brand-strong: #5146d8;
-  --brand-soft: #eeedff;
-  --accent: #13b8a6;
+  --brand: #e9aa18;
+  --brand-strong: #c88708;
+  --brand-soft: #fff4d4;
+  --accent: #16866f;
 }
 
 :root.dark {
@@ -26,10 +26,10 @@
   --ink: #f3f5fc;
   --muted: #a0a8bc;
   --line: rgba(205, 215, 255, .12);
-  --brand: #978dff;
-  --brand-strong: #b1aaff;
-  --brand-soft: rgba(119, 105, 255, .16);
-  --accent: #42d7c1;
+  --brand: #f5c34e;
+  --brand-strong: #ffd879;
+  --brand-soft: rgba(245, 195, 78, .15);
+  --accent: #42c7a5;
 }
 
 html { scroll-behavior: smooth; scrollbar-color: #a5a9bd transparent; scrollbar-width: thin; }
@@ -42,8 +42,8 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .sudden-appear { transition: opacity .45s ease, transform .45s cubic-bezier(.2,.7,.2,1); }
 .showing { opacity: 1; transform: translateY(0); }
 .not-showing { opacity: 0; transform: translateY(1rem); }
-.common-btn { background: linear-gradient(135deg, #7468f2, #5146d8); color: white; border: 1px solid rgba(255,255,255,.18); box-shadow: 0 8px 22px rgba(84, 72, 221, .24); transition: transform .2s ease, box-shadow .2s ease, filter .2s ease; cursor: pointer; }
-.common-btn:hover { filter: brightness(1.07); box-shadow: 0 12px 30px rgba(84, 72, 221, .32); transform: translateY(-2px); }
+.common-btn { background: linear-gradient(135deg, #f6c445, #e9a916); color: #241a05; border: 1px solid rgba(255,255,255,.4); box-shadow: 0 8px 22px rgba(197, 139, 21, .24); transition: transform .2s ease, box-shadow .2s ease, filter .2s ease; cursor: pointer; }
+.common-btn:hover { filter: brightness(1.04); box-shadow: 0 12px 30px rgba(197, 139, 21, .32); transform: translateY(-2px); }
 .common-btn:active { transform: translateY(0) scale(.98); }
 .light-btn { background: var(--surface); color: var(--ink); border: 1px solid var(--line); box-shadow: 0 2px 8px rgba(30, 39, 70, .06); transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease; }
 .light-btn:hover { border-color: color-mix(in srgb, var(--brand) 35%, var(--line)); box-shadow: 0 10px 28px rgba(30, 39, 70, .1); transform: translateY(-2px); }

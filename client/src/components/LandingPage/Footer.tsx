@@ -30,9 +30,9 @@ const Footer = () => {
                     border-t border-slate-200/70
                     dark:border-slate-800
                     bg-gradient-to-br
-                    from-violet-50/80
+                    from-amber-50/80
                     via-white
-                    to-cyan-50/70
+                    to-orange-50/70
                     dark:from-slate-950
                     dark:via-slate-900
                     dark:to-slate-950
@@ -49,7 +49,7 @@ const Footer = () => {
                         h-96
                         w-96
                         rounded-full
-                        bg-violet-400/10
+                        bg-amber-400/10
                         blur-3xl
                     "
                 />
@@ -63,7 +63,7 @@ const Footer = () => {
                         h-96
                         w-96
                         rounded-full
-                        bg-cyan-400/10
+                        bg-orange-400/10
                         blur-3xl
                     "
                 />

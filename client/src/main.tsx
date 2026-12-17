@@ -5,7 +5,10 @@ import { createRoot } from "react-dom/client";
 import { AuthProvider } from "./context/AuthContext";
 import { DashboardProvider } from "./context/DashboardContext";
 import "./index.css";
-import "@fontsource/inter";
+import "@fontsource/inter/400.css";
+import "@fontsource/inter/500.css";
+import "@fontsource/inter/600.css";
+import "@fontsource/inter/700.css";
 import App from "./App";
 import { store } from "./store/store";
 
@@ -19,7 +22,7 @@ createRoot(document.getElementById("root")!).render(
           cssLayerName: "clerk",
 
           variables: {
-            colorPrimary: "#6257e8",
+            colorPrimary: "#e9aa18",
             colorForeground: "#0f172a",
             colorBackground: "#ffffff",
           },
